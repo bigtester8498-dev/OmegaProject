@@ -202,6 +202,26 @@ def read_lines(path):
         return [ln.strip().lstrip("-*• ").strip() for ln in f if ln.strip()]
 
 
+def version_key(v):
+    try:
+        return tuple(int(x) for x in str(v).lstrip("v").split("."))
+    except ValueError:
+        return ()
+
+
+def merge_notes(*lists):
+    """Notes entries of several lists, one per version (the first list wins), newest version first."""
+    seen, out = set(), []
+    for entries in lists:
+        for e in entries:
+            v = e.get("version")
+            if v in seen:
+                continue
+            seen.add(v)
+            out.append(e)
+    return sorted(out, key=lambda e: version_key(e.get("version")), reverse=True)
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8-sig") as f:
@@ -309,9 +329,12 @@ def cmd_pack(a):
     chan_dir = os.path.join(site, "downloads", "test" if a.channel == "test" else "")
     chan_dir = os.path.normpath(chan_dir)
 
-    notes_prev = load_json(os.path.join(chan_dir, "notes.json"), {"entries": []}).get("entries", [])
+    # One history for both channels: a test build's notes.json becomes production's when it is promoted, and the
+    # test channel must show the releases before it too (2026-11-30: it showed only the test builds).
     entry = {"version": version, "date": now, "ru": read_lines(a.notes_ru), "en": read_lines(a.notes_en)}
-    notes = {"entries": [entry] + [e for e in notes_prev if e.get("version") != version]}
+    notes = {"entries": merge_notes([entry],
+                                    load_json(os.path.join(site, "downloads", "notes.json"), {"entries": []}).get("entries", []),
+                                    load_json(os.path.join(site, "downloads", "test", "notes.json"), {"entries": []}).get("entries", []))}
 
     dump_json(os.path.join(chan_dir, "manifest.json"), manifest)
     dump_json(os.path.join(chan_dir, "version.json"),
