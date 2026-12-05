@@ -1,0 +1,924 @@
+{
+  "entries": [
+    {
+      "version": "v0.2.63",
+      "date": "2026-12-05T18:32:41Z",
+      "ru": [
+        "Помощь осаждённой базе теперь везёт грузовик: его грузят в порту, он летит к базе, садится на площадку, ящики и турели разгружают, строители чинят базу.",
+        "Груз считается по урону базы, до 200 контейнеров. Следующий грузовик летит, когда прежний сел или погиб.",
+        "Площадка порта занята — грузовик ждёт своей очереди."
+      ],
+      "en": [
+        "Help for a besieged base now comes by freighter: loaded at a port, it flies to the base, lands on its pad, the crates and turrets are unloaded and the builders repair the base.",
+        "The load follows the base's damage, up to 200 containers. The next freighter leaves once the last one has landed or been lost.",
+        "A freighter waits its turn when the port's pad is taken."
+      ]
+    },
+    {
+      "version": "v0.2.62",
+      "date": "2026-12-05T17:03:32Z",
+      "ru": [
+        "Бой флотов без игрока: строи сближаются, пока их передние корабли не достанут до врага, как в бою по кораблям.",
+        "Флот, который выходит из боя, больше не наступает."
+      ],
+      "en": [
+        "Fleet battles nobody watches: formations close until their foremost ships are in range, as in the ship-by-ship fight.",
+        "A fleet breaking off no longer advances."
+      ]
+    },
+    {
+      "version": "v0.2.61",
+      "date": "2026-12-05T16:17:20Z",
+      "ru": [
+        "Флоты летают по трассам.",
+        "У каждой трассы в системе есть устье: за самой дальней орбитой, в сторону соседней звезды.",
+        "Улетающий флот 2 минуты заряжает двигатель (двигатели разгораются), потом летит к устью трассы и уходит в неё.",
+        "Прилетающий флот выходит из устья и летит на свою позицию; над базами флоты больше не появляются.",
+        "Флот, который проходит систему транзитом, пересекает её до следующего устья и заряжается там.",
+        "Подписи и карты говорят, куда летит флот: «летит к устью трассы на X», «прибыл с трассы из X, летит к Y»."
+      ],
+      "en": [
+        "Fleets fly the lanes.",
+        "Each lane has a mouth in the system, beyond the outermost orbit, toward the neighbour star.",
+        "A departing fleet charges its drive for 2 minutes (engines brighten), then flies to the lane's mouth and enters the lane.",
+        "An arriving fleet comes out of the mouth and flies to its station; fleets no longer appear over bases.",
+        "A fleet passing through a system crosses it to the next mouth and charges there.",
+        "Labels and maps say where a fleet is going: \"flying to the mouth of the lane to X\", \"in from the lane from X, flying to Y\"."
+      ]
+    },
+    {
+      "version": "v0.2.60",
+      "date": "2026-12-05T15:06:47Z",
+      "ru": [
+        "Колониальный корабль строится, загружается и может погибнуть.",
+        "Корпус колониального корабля растёт на площадке верфи порта: 600 с на одной верфи, 300 с с нанитами.",
+        "Когда корпус готов, 5000 колонистов идут от штаба к грузовой двери, по человеку за фигуру; корабль взлетает через 10 с после последнего.",
+        "Цель в той же системе: корабль летит к ней внутри системы.",
+        "Развёрнутый войной корабль возвращается в порт, садится, колонисты выходят и снова живут в колонии; пустой корпус ждёт следующего заказа.",
+        "Вражеский флот может перехватить колониальный корабль: лучи, взрыв, обломки. Новость «колониальный корабль погиб» и остановка карты «колониальный корабль под огнём».",
+        "Старт «Колонист» не изменился: корабль дан сценарием и взлетает через 10 с."
+      ],
+      "en": [
+        "Colony ships are built, boarded and can be lost.",
+        "A colony ship's hull grows on the port's yard pad: 600 s at one yard, 300 s with nanite.",
+        "When the hull is done, 5000 colonists walk from the headquarters to the cargo door, one figure each; the ship lifts off 10 s after the last.",
+        "A target in the same system is flown to within the system.",
+        "A ship turned back by war flies home to its port, lands, and its colonists walk out and rejoin the colony; the empty hull waits for the next order.",
+        "A hostile fleet can intercept a colony ship: beams, an explosion, a wreck. News \"colony ship lost\" and a map stop \"colony ship under fire\".",
+        "The Colonist start is unchanged: the scenario gives the ship and it lifts off after 10 s."
+      ]
+    },
+    {
+      "version": "v0.2.59",
+      "date": "2026-12-05T14:27:40Z",
+      "ru": [
+        "Бой флотов без наблюдателя ближе к бою, который видишь.",
+        "Флот, у которого впереди стоят десантные корабли, а крейсера сзади, больше не замирает на дни без единого выстрела: он сближается, пока передние корабли не найдут цель.",
+        "Строй в бою без наблюдателя идёт в том же порядке, что и в видимом: заслон, сопровождение, ядро, тыл.",
+        "Ушедший из боя флот сохраняет строй.",
+        "Долгая перемотка в войну быстрее: на одном сиде средний год 3.6 с вместо 7.7 с."
+      ],
+      "en": [
+        "Fleet battles nobody watches are closer to the battle you see.",
+        "A fleet with troopships in front and cruisers behind no longer stands for days without firing: it closes until its front ships have a target.",
+        "The unwatched battle keeps the same formation order as the watched one: screen, escort, core, rear.",
+        "A fleet that breaks off keeps its formation.",
+        "Long time skips during wars are faster: on one seed a mean year 3.6 s instead of 7.7 s."
+      ]
+    },
+    {
+      "version": "v0.2.58",
+      "date": "2026-12-05T13:46:29Z",
+      "ru": [
+        "Флоты строятся на верфях.",
+        "Вместо мгновенной мобилизации за 10 минут корабли строят верфи столицы, по корпусу за раз: корвет 20 с, десантный корабль 30 с, фрегат 45 с, крейсер 120 с.",
+        "На площадке верфи корпус растёт по мере постройки, готовый корабль взлетает и летит к своему флоту.",
+        "Десантников тоже производят: каждый стоит промышленности и времени верфи.",
+        "Разрушенная верфь ничего не строит, починенная продолжает заказ.",
+        "Корабли с верфей сражаются в бою флотов со своими характеристиками."
+      ],
+      "en": [
+        "Fleets are built at shipyards.",
+        "Instead of an instant 10-minute mobilisation, the capital's yards build ships one hull at a time: corvette 20 s, troopship 30 s, frigate 45 s, cruiser 120 s.",
+        "A hull grows on the yard pad as it is built; a finished ship lifts off and flies to its fleet.",
+        "Troopers are made too: each costs industry and yard time.",
+        "A destroyed yard builds nothing; a repaired one carries on with its order.",
+        "Yard-built ships fight in fleet battles with their own class stats."
+      ]
+    },
+    {
+      "version": "v0.2.57",
+      "date": "2026-12-05T08:06:26Z",
+      "ru": [
+        "Рой участвует в бою за поселение.",
+        "Стрелки гарнизона стоят на постах вокруг каждого поселения и стреляют по рою.",
+        "Жуки в пределах 15 м бросаются на солдат любой стороны и кусают их: и защитников, и десант.",
+        "Гарнизон больше не теряет половину людей, когда рой берёт штаб; потери теперь только от укусов на постах.",
+        "При большом рое поселения держатся лучше.",
+        "Десантные корабли ждут, пока флот вторжения долетит до точки высадки."
+      ],
+      "en": [
+        "The swarm takes part in the settlement fight.",
+        "Garrison riflemen stand at posts round each settlement and shoot the swarm.",
+        "Bugs within 15 m turn on soldiers of either side and bite them: defenders and invaders alike.",
+        "The garrison no longer loses half its people when the swarm takes the headquarters; losses come only from bites at the posts.",
+        "Settlements hold better against a large swarm.",
+        "Troopships wait until the invading fleet has reached its landing station."
+      ]
+    },
+    {
+      "version": "v0.2.56",
+      "date": "2026-12-05T07:35:25Z",
+      "ru": [
+        "Бой флотов на орбите идёт корабль против корабля.",
+        "Все корабли всех флотов в системе нарисованы в настоящем размере и в строю.",
+        "Бой в пределах 100 км от игрока на x1 считается по каждому кораблю: корабли маневрируют, лучи попадают и промахиваются, сбитые взрываются, обломки дрейфуют и кувыркаются.",
+        "Проигрывающий флот выходит из боя, заряжает двигатель и уходит. Подпись: «выходит из боя». Новость и остановка карты «выход из боя».",
+        "Десантные корабли гибнут вместе с десантом.",
+        "ИИ больше не гонит разбитый флот через систему, где стоит сильный враг."
+      ],
+      "en": [
+        "Fleet battles in orbit are fought ship by ship.",
+        "Every ship of every fleet in the system is drawn at true size in its formation.",
+        "A battle within 100 km of the player at x1 is fought per ship: ships manoeuvre, beams hit and miss, kills explode, wrecks drift and tumble.",
+        "The losing fleet breaks off, charges its drive and leaves. Label \"breaking off\"; news and a map stop \"break-off\".",
+        "Troopships die with their troops.",
+        "The AI no longer sends a beaten fleet through a system held by a stronger enemy."
+      ]
+    },
+    {
+      "version": "v0.2.55",
+      "date": "2026-12-05T06:22:25Z",
+      "ru": [
+        "Редкие ресурсы добываются по-настоящему.",
+        "Экстрактор выдаёт ящик ресурса по своему циклу от месторождения. Рабочий относит ящик на склад колонии.",
+        "У двери склада видна стопка ящиков.",
+        "Запас хранится на складе каждой колонии. Запас фракции = склады её колоний + столица.",
+        "В панели колонии строки «Склад редких» и «Экстрактор: работает/стоит». Разрушенный экстрактор ничего не добывает."
+      ],
+      "en": [
+        "Rare resources are mined for real.",
+        "The extractor puts out a crate on its deposit's cycle. A worker carries it to the colony's store.",
+        "A stack of crates stands at the store's door.",
+        "Stock is kept in each colony's store. A faction's stock = its colonies' stores + its capital.",
+        "The colony panel shows \"Rare store\" and \"Extractor: working/stopped\". A wrecked extractor mines nothing."
+      ]
+    },
+    {
+      "version": "v0.2.54",
+      "date": "2026-12-05T04:25:38Z",
+      "ru": [
+        "Вторжение в поселение идёт как настоящий бой.",
+        "В каждом поселении стоят солдаты: стрелки на постах, расчёты у турелей.",
+        "Десантные корабли спускаются с позиции флота к шести площадкам каждые 20 с. Десант строится в ряды и идёт на штурм.",
+        "Рядом с игроком на x1 бой идёт по каждому солдату: трассеры, павшие остаются лежать, попадания миниганом засчитываются любой стороне.",
+        "В захваченном поселении остаются солдаты захватчика, лишний десант грузится обратно.",
+        "Подпись флота: «высадка в X (на земле, на борту, потери; защитники a из b)».",
+        "Вторжения длятся минуты, как дают численности, поэтому войны стали короче, а захваченное чаще отбивают обратно."
+      ],
+      "en": [
+        "An invasion of a settlement plays out as a real fight.",
+        "Every settlement has soldiers: riflemen at their posts, crews at the turrets.",
+        "Troopships come down from the fleet's station to six landing slots every 20 s. The troopers form up in rows and assault.",
+        "Near the player at x1 the fight is per soldier: tracers, the fallen stay where they drop, minigun hits count for either side.",
+        "A captured settlement keeps the attacker's soldiers; surplus troops re-embark.",
+        "Fleet label: \"landing at X (ground, aboard, lost; defenders a of b)\".",
+        "Invasions take minutes, as the counts give, so wars are shorter and occupied systems are retaken more often."
+      ]
+    },
+    {
+      "version": "v0.2.53",
+      "date": "2026-12-05T04:07:48Z",
+      "ru": [
+        "Поселение может пасть перед роем, потом его чинят.",
+        "Когда рой у стен, рабочие прячутся в штабе, бригада латает стены ящиками.",
+        "Штаб на нуле становится горящей руиной с провалившейся крышей и сам больше не чинится. После этого рой ломает турели по одной (турель наклоняется, теряет голову, горит и замолкает), потом здания.",
+        "Помощь привозит бригаду из 24 строителей и ящики. Строители ждут у площадки, пока рой внутри руин, потом носят ящики к повреждённым постройкам, и руины отрастают в лесах.",
+        "Строка состояния: «штаб разрушен», «люди в штабе», «бригада N/24 чинит X», «нет ящиков для ремонта».",
+        "Налог колонии считается по доле её баз, которые работают. ИИ посылает помощь примерно в 4 раза чаще."
+      ],
+      "en": [
+        "A settlement can fall to the swarm and be repaired.",
+        "With the swarm at the walls, workers shelter in the headquarters and the crew patches the walls with crates.",
+        "A headquarters at 0 becomes a burning ruin with its roof fallen in and no longer heals itself. The swarm then takes the turrets one by one (each tilts, loses its head, burns and falls silent), then the buildings.",
+        "A relief brings a crew of 24 builders and crates. The builders wait at the pad while the swarm is inside the ruin, then carry crates to the damaged structures, and the ruins grow back inside scaffolds.",
+        "HUD: \"HQ destroyed\", \"people in the HQ\", \"crew N/24 repairing X\", \"no crates for the repair\".",
+        "A colony's tax follows the share of its bases at work. The AI sends help about 4 times as often."
+      ]
+    },
+    {
+      "version": "v0.2.52",
+      "date": "2026-12-05T02:18:26Z",
+      "ru": [
+        "Флоты стоят на настоящих орбитах над планетами и лунами, не ниже 3 км. Союзные флоты стоят рядом, враждебные в 5 км друг от друга. Все карты показывают одно и то же место.",
+        "Флот, который идёт в бой к другой планете или высаживает десант, 2 минуты заряжает прыжок, потом перелетает за 2-5 секунд. Подпись и карта пишут «заряжает прыжок» и «летит из X в Y»."
+      ],
+      "en": [
+        "Fleets stand in real orbits over planets and moons, at least 3 km up. Friendly fleets stand side by side, hostile ones 5 km apart. Every map shows the same place.",
+        "A fleet going to a battle at another planet or to an invasion charges its drive for 2 minutes, then crosses in 2-5 seconds. The label and the map say \"charging its drive\" and \"flying from X to Y\"."
+      ]
+    },
+    {
+      "version": "v0.2.51",
+      "date": "2026-12-05T02:02:13Z",
+      "ru": [
+        "Основание колонии идёт на глазах. После посадки колонистского корабля грузчики выносят турели, строители выходят из грузовой двери, у площадок появляются контейнеры, здания растут по мере укладки ящиков.",
+        "Турели стреляют через 63-75 секунд после посадки, штаб готов примерно за 7 минут, верфь за 31. Здание работает, только когда достроено.",
+        "Потом колонны вездеходов везут бригады к остальным поселениям в 2-5 км. Рядом с контейнером E: уложить ящик самому.",
+        "Таймер «база поднимается за 60 секунд» убран."
+      ],
+      "en": [
+        "A colony is founded in front of you. After the colony ship lands, loaders carry the turrets out, builders come out of the cargo door, containers appear by the sites and buildings rise as crates are fitted.",
+        "Turrets fire 63-75 seconds after touchdown, the HQ stands in about 7 minutes, the shipyard in 31. A building works only when complete.",
+        "Then crawler convoys take crews to the other settlements 2-5 km away. E next to a container fits a crate yourself.",
+        "The 60 second \"base rises\" timer is gone."
+      ]
+    },
+    {
+      "version": "v0.2.50",
+      "date": "2026-12-05T00:22:40Z",
+      "ru": [
+        "Вызов корабля (R): если ты в 10 м от посадочной площадки, корабль садится на неё. Иначе, и на телах без площадок, он садится на ближайшее ровное свободное место рядом с тобой, дверью к тебе, борт в 3-5 м.",
+        "Корабль не садится на здания, турели, площадки и другие корабли; склон не круче 15°. HUD пишет, куда он сядет."
+      ],
+      "en": [
+        "Ship call (R): within 10 m of a landing pad the ship lands on it. Otherwise, and on bodies with no pads, it lands on the nearest level free spot next to you, door toward you, hull 3-5 m away.",
+        "It avoids buildings, turrets, pads and other ships; slope at most 15 degrees. The HUD says where it will land."
+      ]
+    },
+    {
+      "version": "v0.2.49",
+      "date": "2026-12-05T00:09:41Z",
+      "ru": [
+        "Поселения работают на глазах. В пределах 3 км от игрока у каждой базы и поселения есть рабочие: стоят у своего здания, работают, несут ящик на склад и возвращаются.",
+        "Дальше 3.3 км поселение снова считается формулой, выпуск тот же. При ускорении времени на карте рабочие уходят в формулу и возвращаются на x1.",
+        "F3 показывает рабочих по каждой базе."
+      ],
+      "en": [
+        "Settlements work in front of you. Within 3 km of the player every base and settlement has its workers: they work at their building, carry a crate to the store and walk back.",
+        "Beyond 3.3 km the settlement goes back to the formula with the same output. At fast map speeds the workers fold into the formula and come back at x1.",
+        "F3 lists the workers of each base."
+      ]
+    },
+    {
+      "version": "v0.2.48",
+      "date": "2026-12-04T23:52:21Z",
+      "ru": [
+        "Колонизационный корабль взлетает и садится медленно: 8 секунд плавного подъёма с площадки, потом прыжок на орбиту.",
+        "Посадка: прыжок до 72 м над площадкой, затем почти 10 секунд спуска с мягким касанием. В трюме строка с высотой.",
+        "Время прибытия и основания колонии не изменилось."
+      ],
+      "en": [
+        "The colony ship lifts off and lands slowly: an 8 second steady climb off the pad, then the drive into orbit.",
+        "Landing: the drive brings it to 72 m over the pad, then almost 10 seconds of powered descent to a soft touchdown. The hold shows the height.",
+        "Arrival and founding times are unchanged."
+      ]
+    },
+    {
+      "version": "v0.2.47",
+      "date": "2026-12-04T23:33:21Z",
+      "ru": [
+        "Флоты на картах. На карте системы каждый флот виден у планеты или луны, на орбите которой стоит, с числом кораблей; летящие в систему и из неё видны у края.",
+        "На карте галактики видны все флоты: стоящие, в бою, при высадке, заряжающие прыжок. Форма метки показывает, что флот делает.",
+        "Флот выбирается щелчком или в списке «Флоты» боковой панели. Кнопка «Лететь к флоту» ведёт корабль на орбиту к нему, из другой системы тоже."
+      ],
+      "en": [
+        "Fleets on the maps. On the system map every fleet shows beside the planet or moon it orbits, with its ship count; fleets flying in or out show at the edge.",
+        "On the galaxy map every fleet shows: standing, in battle, invading, charging its drive. The mark's shape says what it does.",
+        "Click a fleet or pick it in the side panel's \"Fleets\" list. \"Fly to the fleet\" takes the ship into orbit by it, also from another system."
+      ]
+    },
+    {
+      "version": "v0.2.46",
+      "date": "2026-12-04T23:08:50Z",
+      "ru": [
+        "Рой: клавиши 1-6 сразу ставят ровно это число. Новые жуки вылезают из земли равномерно по всему кругу, а не с одной стороны.",
+        "При уменьшении первыми зарываются самые дальние. Волны пополнения тоже идут со всех сторон.",
+        "Поле путей теперь покрывает верфь: жуки больше не застревают у её стены.",
+        "«У стен» считает всех, кто у штаба. На каждое нажатие строка в HUD."
+      ],
+      "en": [
+        "Swarm: keys 1-6 set exactly that count at once. New bugs dig out evenly all round the ring, not from one side.",
+        "A lower count burrows the farthest ones first. Refill waves come from every side too.",
+        "The flow field now covers the shipyard: bugs no longer pile up at its wall.",
+        "\"At the walls\" counts every bug at the HQ. A HUD line on each key."
+      ]
+    },
+    {
+      "version": "v0.2.45",
+      "date": "2026-12-04T22:30:51Z",
+      "ru": [
+        "Колонизационный корабль улетает по своему расписанию: через 10 секунд после старта маршрута, с игроком на борту или без него.",
+        "Выход из трюма и возвращение больше ничего не сбрасывают; все колонизационные корабли в системе взлетают сами."
+      ],
+      "en": [
+        "A colony ship leaves on its own clock: 10 seconds after its route starts, with or without the player aboard.",
+        "Leaving the hold and coming back no longer resets anything; every colony ship in the system lifts off on its own."
+      ]
+    },
+    {
+      "version": "v0.2.44",
+      "date": "2026-12-02T15:43:26Z",
+      "ru": [
+        "Корабль колонистов, на котором летит игрок, взлетает примерно через 10 секунд, а не через 2 минуты. Заряд прыжка идёт уже на орбите.",
+        "В трюме на орбите клавиша T ускоряет время: мир живёт дальше, каждая система на пути занимает до 5 секунд. Ускорение само останавливается, если в системе бой, вторжение, враждебный флот, новая война или маршрут изменён. Перед посадкой оно выключается."
+      ],
+      "en": [
+        "The colony ship the player rides lifts off after about 10 seconds instead of 2 minutes. The jump drive charges in orbit.",
+        "In orbit, T in the hold speeds up time: the world goes on, each system on the way takes up to 5 seconds. It stops by itself on a battle, invasion, hostile fleet, new war or a changed route in the system, and switches off before landing."
+      ]
+    },
+    {
+      "version": "v0.2.43",
+      "date": "2026-12-02T00:14:23Z",
+      "ru": [
+        "Политические новости больше не затихают на годы во второй половине игры. Причина: одна фракция набирала больше трети колоний, и дальше никто не решался воевать.",
+        "Против сильнейшей фракции теперь собирается коалиция её свободных соседей, её вассалы в такой войне могут перейти на другую сторону, а при мире она берёт дань на 5 лет вместо земли.",
+        "В журнале возвраты систем по миру больше не считаются тревогой о скачке территории."
+      ],
+      "en": [
+        "Politics news no longer goes quiet for years in the late game. Cause: one faction grew past a third of the colonies and nobody dared fight it.",
+        "A war on the strongest faction now draws a coalition of its free neighbours, its vassals may change sides in such a war, and at a limited peace it takes a 5-year tribute instead of land.",
+        "The journal no longer reports systems returned at peace as territory jump alarms."
+      ]
+    },
+    {
+      "version": "v0.2.42",
+      "date": "2026-12-01T22:17:43Z",
+      "ru": [
+        "Войны между сравнимыми фракциями теперь идут дни и недели, а не один день: потери в боях считаются от военного потенциала фракции на момент объявления войны, проигравший сдаётся, только когда истощён или явно слабее. ИИ атакует у каждого врага одну систему за раз.",
+        "Восставшие могут поднять свои колонии: первая проверка восстания колонии в день начала, у повстанцев флот по силам, неделю держатель не атакует их столицу.",
+        "Известное: после 50-го года на части галактик политические новости затихают на месяцы, это следующая задача."
+      ],
+      "en": [
+        "Wars between comparable factions now last days and weeks, not one day: battle losses count against the faction's war potential at the declaration, and the loser gives up only when worn out or clearly weaker. The AI attacks one system of each enemy at a time.",
+        "Rebels can raise their colonies: the first colony uprising check runs on the revolt's day, the rebels get a fleet sized to the stakes, and for a week the holder does not attack their capital.",
+        "Known: after year 50 some galaxies go months without political news; that is the next task."
+      ]
+    },
+    {
+      "version": "v0.2.41",
+      "date": "2026-12-01T21:43:56Z",
+      "ru": [
+        "Десант теперь виден в мире: десантные транспорты отделяются от флота, садятся у поселений защитника волнами, высаживают войска и улетают за следующей волной.",
+        "У штаба идёт настоящий бой: десантники с винтовками против гарнизона, с трассерами; вдали обе стороны видны фигурками.",
+        "Исход десанта тот же, смотришь ты или нет. Но можно вмешаться: убитые тобой из минигана десантники ослабляют вторжение и могут его сорвать, убитые защитники ускоряют захват.",
+        "После захвата атакующие держат позицию, после провала у зон высадки остаются обломки транспортов. В метке флота видно, сколько осталось гарнизона и десанта и прогресс высадки."
+      ],
+      "en": [
+        "Invasions are now visible in the world: assault transports leave the fleet, land at the defender's settlements in waves, unload troops and fly back for the next wave.",
+        "A real fight at the headquarters: riflemen against the garrison, with tracers; far away both sides show as figures.",
+        "An invasion ends the same whether you watch or not, but you can step in: troopers you kill with the minigun weaken the invasion and can make it fail, defenders you kill speed up the capture.",
+        "After a capture the attackers hold their line; after a failure wrecked transports stay at the landing zones. The fleet label shows the garrison and troops left and the invasion's progress."
+      ]
+    },
+    {
+      "version": "v0.2.40",
+      "date": "2026-12-01T21:29:54Z",
+      "ru": [
+        "Смена числа жуков (1-6) теперь одинакова для всех поселений: новые жуки появляются со следующей волной и идут к стенам столько же, сколько настоящие (около полутора минут), а не оказываются у стен через секунду. Короткое нажатие на большое число больше не сносит штабы по всей галактике, пока живой рой у тебя рядом ещё идёт.",
+        "Поселение, ставшее живым в момент смены числа, больше не остаётся со старым числом.",
+        "Если у поселения нет данных об обороне, панель пишет «нет роя», а не «Штаб 100%»."
+      ],
+      "en": [
+        "Changing the swarm count (1-6) now works the same for every settlement: new units come with the next wave and walk to the walls as long as real ones do (about a minute and a half) instead of reaching them in a second. A short press of a high count no longer brings down headquarters across the galaxy while the live swarm near you is still walking.",
+        "A settlement that turned live at the moment of a count change no longer keeps the old count.",
+        "A settlement with no defence data reads \"no swarm\" in the panel, not \"HQ 100%\"."
+      ]
+    },
+    {
+      "version": "v0.2.39",
+      "date": "2026-12-01T20:39:45Z",
+      "ru": [
+        "Старт колониста: твой корабль больше не стоит внутри корабля колонистов. Он ждёт на своей площадке у базы, корабль колонистов стоит на площадке верфи. После посадки колонии твой корабль взлетает и летит, как обычно.",
+        "В трюме корабля колонистов видны криокапсулы со спящими колонистами; всё, что не пускает пройти, теперь видно.",
+        "В трюме видно, чего ждёт корабль: сколько осталось до прыжка, зарядка привода, взлёт, посадка. Последнюю минуту перед прыжком двигатели разгораются.",
+        "После посадки тебя больше не выбрасывает из трюма: дверь открыта, выход по E у двери."
+      ],
+      "en": [
+        "Colonist start: your own ship no longer stands inside the colony ship. It waits on its own pad at the base, the colony ship stands on the shipyard pad. After the colony lands your ship lifts off and travels as usual.",
+        "The colony ship's hold shows its cryo pods with sleeping colonists; everything that blocks your way is now visible.",
+        "The hold shows what the ship is waiting for: time to the next jump, drive charging, liftoff, landing. The engines glow up over the last minute before a jump.",
+        "After landing you are no longer thrown out of the hold: the door is open, E at the door steps out."
+      ]
+    },
+    {
+      "version": "v0.2.38",
+      "date": "2026-12-01T20:31:50Z",
+      "ru": [
+        "Рой выбирается из-под земли: жуки новой волны вылезают из грунта по одному, со случайной задержкой до 3 секунд, а не все разом. Пока жук не вылез, турели по нему не стреляют.",
+        "Флоты в мире наконец видны: раньше корабли не рисовались вовсе (сборка выкидывала нужный вариант шейдера), была одна метка. Теперь у корвета, фрегата, крейсера и десантного транспорта своя форма, цвет фракции, свечение двигателей, строй: крейсеры в центре, фрегаты вокруг, корветы впереди, транспорты сзади.",
+        "Метка флота короче, в одну строку, и не уезжает за край экрана; состав по типам показывается, когда прицел на флоте."
+      ],
+      "en": [
+        "The swarm digs out of the ground: units of a new wave climb out one by one with a random delay of up to 3 seconds instead of all at once. Turrets do not fire at a unit until it is out.",
+        "Fleets in the world are finally visible: the ships were never drawn (the build stripped the shader variant they needed), only the label showed. Now corvettes, frigates, cruisers and assault transports each have their own shape, the faction colour, engine glow and a formation: cruisers in the centre, frigates around, corvettes ahead, transports behind.",
+        "The fleet label is one short line and stays on screen; the composition by type shows while the crosshair is on the fleet."
+      ]
+    },
+    {
+      "version": "v0.2.37",
+      "date": "2026-12-01T19:37:59Z",
+      "ru": [
+        "Восстание теперь война за независимость: повстанцы получают одну столицу и флот, остальные их бывшие колонии становятся целью войны и переходят по одной, через вторжение или восстание колонии.",
+        "Больше нет скачков, когда фракция за день получала 20-40 систем: пустые системы остаются за владельцем, пока у него есть колония рядом, оккупация не забирает территорию.",
+        "Мир больше не отменяет идущие вторжения: ИИ не заключает мир, пока между сторонами идёт вторжение, вынужденный мир ждёт их окончания. Войны чаще заканчиваются с результатом, а не белым миром.",
+        "Новые события восстаний в новостях, остановках карты и журнале sim.log."
+      ],
+      "en": [
+        "A revolt is now a war of independence: the rebels get one capital and a fleet, their other former colonies become the war's goal and change side one by one, by invasion or a colony's uprising.",
+        "No more days when a faction got 20-40 systems at once: empty systems stay with their owner while it holds a colony nearby, and occupation does not take territory.",
+        "Peace no longer calls off running invasions: the AI makes no peace while an invasion between the two runs, and a forced peace waits for them to end. Wars end with a result more often, less white peace.",
+        "Revolt events in the news, map stops and the sim.log journal."
+      ]
+    },
+    {
+      "version": "v0.2.36",
+      "date": "2026-12-01T19:19:37Z",
+      "ru": [
+        "Флоты видны в космосе: флот фракции в твоей системе нарисован кораблями по их настоящему числу (до 48 на флот) над её базой, с подписью.",
+        "Корабли колонистов настоящие: в твоей системе корабль колонии стоит на верфи, взлетает, летит через лог-двигатель и садится на новой планете.",
+        "Можно ехать с колонистами: E у грузового люка севшего корабля, внутри трюм с капсулами. Летит экипаж фракции. После посадки E выводит наружу.",
+        "После посадки корабль остаётся первым зданием новой базы, остальные здания поднимаются одно за другим за минуту.",
+        "R пешком вызывает твой корабль к ближайшей площадке, если он остался в другой системе.",
+        "У баз колоний есть верфь.",
+        "Новый старт «Колонист»: ты просыпаешься в трюме корабля колонистов, через 2 минуты взлёт к новой планете."
+      ],
+      "en": [
+        "Fleets show in space: a faction's fleet in your system is drawn as its real number of ships (up to 48 a fleet) above its base, with a label.",
+        "Colony ships are real: in your system a colony ship waits at the shipyard, lifts off, flies by log drive and lands on the new planet.",
+        "Ride along with the colonists: E at a landed ship's cargo door, a hold with cryo pods inside. The faction's crew flies. After landing, E takes you out.",
+        "After landing the ship stays as the new base's first building; the other buildings rise one by one over a minute.",
+        "R on foot calls your own ship to the nearest pad when it was left in another system.",
+        "Colony bases have a shipyard.",
+        "New start \"Colonist\": you wake in a colony ship's hold, liftoff to a new planet in 2 minutes."
+      ]
+    },
+    {
+      "version": "v0.2.35",
+      "date": "2026-12-01T17:49:08Z",
+      "ru": [
+        "У каждой войны есть цель: граница, завоевание, унижение, дань, ресурс, освобождение или полная война. Цель видна в новостях и в подсказке войны на панели фракций.",
+        "Счёт войны от -100 до 100: удержанные системы цели, бои, неудачные вторжения, усталость.",
+        "Захваченная в войне система теперь оккупирована, а не отдана навсегда. При мире системы цели переходят по условиям, остальные возвращаются.",
+        "Условия мира по счёту: полная цель, часть, белый мир или проигрыш нападающего. Бывают договоры: дань, поставки ресурса, открытый рынок. Нарушение договора даёт повод к войне.",
+        "Фракции выбирают цель по характеру: жадные хотят дани и рынков, гордые помнят оскорбления, бесчестные разрывают пакты ради малой войны.",
+        "На карте оккупированные системы отмечены. Новые события есть в остановках карты и в журнале sim.log."
+      ],
+      "en": [
+        "Every war has a goal: border, conquest, humiliation, tribute, resource, liberation or total war. The goal shows in the news and in the war's hint on the factions panel.",
+        "War score from -100 to 100: goal systems held, battles, failed invasions, exhaustion.",
+        "A system taken in a war is now occupied, not ceded for good. At peace the goal systems pass by the terms and the rest go back.",
+        "Peace terms follow the score: the full goal, part of it, white peace or the attacker's loss. Contracts: tribute, resource supply, open market. Breaking one is a casus belli.",
+        "Factions pick goals by character: greedy ones want tribute and markets, proud ones remember insults, ones of little honour break pacts for a small war.",
+        "Occupied systems are marked on the map. The new events are in the map stops and the sim.log journal."
+      ]
+    },
+    {
+      "version": "v0.2.34",
+      "date": "2026-12-01T17:33:27Z",
+      "ru": [
+        "Журнал симуляции пишется сам: logs/sim.log рядом с settings.json. Каждая смена владельца, война, мир, восстание и смерть фракции записаны с причиной и числами до и после.",
+        "Раз в игровой год и при каждой остановке карты в журнал пишется сводка по всем фракциям (строки snap).",
+        "Если у фракции за один шаг меняется 3 и больше систем, в журнал и в Player.log пишется строка ALERT с причинами.",
+        "Подробность по разделам: консоль «log politics 3» или «log all 2», settings.json \"simLog\".",
+        "F11 или «Сохранить отчёт об ошибке» в меню паузы: zip с логами, сохранением и скриншотом, его и присылать.",
+        "Флоты видны на карте и на скорости Max: перелёты между кадрами рисуются по их настоящему пути и гаснут.",
+        "Кнопка «Записать в лог» в панели фракций убрана."
+      ],
+      "en": [
+        "The sim journal writes itself: logs/sim.log next to settings.json. Every change of owner, war, peace, revolt and faction death is written with its cause and the counts before and after.",
+        "Once a game year and at every map stop the journal gets a summary of all factions (snap lines).",
+        "When a faction's system count changes by 3 or more in one step, an ALERT line with the causes goes to the journal and Player.log.",
+        "Detail per category: console \"log politics 3\" or \"log all 2\", settings.json \"simLog\".",
+        "F11 or \"Save bug report\" in the pause menu: a zip with logs, the save and a screenshot; send that.",
+        "Fleets show on the map at Max speed too: flights between frames are drawn along their real path and fade.",
+        "The \"Write to log\" button in the factions panel is gone."
+      ]
+    },
+    {
+      "version": "v0.2.33",
+      "date": "2026-12-01T16:18:30Z",
+      "ru": [
+        "Панель фракций на карте галактики: кнопка «Фракции» или клавиша F.",
+        "По каждой фракции: колонии, системы, население, войны и договоры.",
+        "Три вкладки: экономика, флот, редкие ресурсы. Клик по заголовку сортирует, клик по строке выбирает фракцию.",
+        "Кнопка «Записать в лог» пишет таблицу в Player.log (строки factions:)."
+      ],
+      "en": [
+        "Factions panel on the galaxy map: the \"Factions\" button or the F key.",
+        "Per faction: colonies, systems, population, wars and treaties.",
+        "Three tabs: economy, military, rare resources. Click a header to sort, a row to select the faction.",
+        "\"Write to log\" puts the table into Player.log (factions: lines)."
+      ]
+    },
+    {
+      "version": "v0.2.32",
+      "date": "2026-12-01T15:49:58Z",
+      "ru": [
+        "Бинокль (B) работает на борту корабля и в кресле пилота. Из кабины земля видна только через окно.",
+        "Рой с орбиты снова в настоящем размере: увеличение из 0.2.29 убрано, дальний уровень детализации (пятно 12-24 км) вернулся.",
+        "Яркость дальнего пятна считается по реальному числу юнитов на пиксель: с 15-40 км рой виден, а не исчезает.",
+        "Для отладки в Player.log: строки binoculars: при каждом включении бинокля и swarm-far: для дальнего роя."
+      ],
+      "en": [
+        "Binoculars (B) work aboard the ship and in the pilot's seat. From the cabin the ground shows only through a window.",
+        "The swarm from orbit is at its true size again: the 0.2.29 enlargement is gone and the far detail level (spot at 12-24 km) is back.",
+        "The far spot's strength comes from the real number of units per pixel, so the swarm stays visible from 15-40 km.",
+        "For debugging, Player.log has binoculars: lines on each toggle and swarm-far: lines for the far swarm."
+      ]
+    },
+    {
+      "version": "v0.2.31",
+      "date": "2026-12-01T13:49:52Z",
+      "ru": [
+        "Восстания: мёртвая фракция поднимается не больше одного раза. Раньше в некоторых галактиках одна и та же фракция каждый год восставала и снова гибла, и новости тонули в захватах. Теперь в такой галактике за 100 лет 83 захвата вместо 988."
+      ],
+      "en": [
+        "Revolts: a dead faction rises at most once. Before, in some galaxies the same faction revolted and died again every year, and the news drowned in captures. Such a galaxy now has 83 captures in 100 years instead of 988."
+      ]
+    },
+    {
+      "version": "v0.2.30",
+      "date": "2026-12-01T13:05:53Z",
+      "ru": [
+        "Редкие ресурсы: экзокристаллы (сила флота в бою +25%), антиматерия (прыжки по трассам на 40% быстрее), наниты (постройка вдвое быстрее), биогель (рост колоний +30%, гарнизоны против роя сильнее). Их добывают колонии на планетах с месторождением, запас у фракции общий, бонус есть только когда ресурс оплачен в момент траты.",
+        "Торговля: фракции назначают цены, вводят эмбарго и продают только тем, с кем есть торговый договор. Товар идёт конвоем по трассам. Отказ продать или завышенная цена копят обиду, из неё бывают войны за ресурсы.",
+        "На карте: ромбики месторождений у систем, в панели фракции запасы, политика трат и цены. Новости о ценах, эмбарго, первых сделках и войнах за ресурсы. Строки resource: пишутся в Player.log.",
+        "Старые сохранения загружаются, карта галактики в них прежняя."
+      ],
+      "en": [
+        "Rare resources: exocrystal (fleet battle strength +25%), antimatter (lane jumps 40% faster), nanite (builds twice as fast), biogel (colony growth +30%, stronger garrisons against the swarm). Colonies on planets with a deposit mine them, the stock belongs to the faction, and the bonus applies only when the resource is paid at the moment of use.",
+        "Trade: factions set prices, impose embargoes and sell only under a trade treaty. Goods travel as convoys on the lanes. A refusal to sell or a price too high builds a grievance, which can lead to resource wars.",
+        "On the map: deposit diamonds next to systems, faction panel with stocks, spending policy and prices. News on prices, embargoes, first sales and resource wars. resource: lines go to Player.log.",
+        "Old saves load, with their galaxy map unchanged."
+      ]
+    },
+    {
+      "version": "v0.2.29",
+      "date": "2026-12-01T11:41:21Z",
+      "ru": [
+        "Рой виден с орбиты: поселение под атакой выглядит одинаково с 15 км и выше, пока планета крупная. Раньше дальше 15 км от него оставалась пара пикселей.",
+        "Новая скорость «Макс» на карте: до года за секунду или сколько успевает компьютер. В строке даты видна реальная скорость.",
+        "Остановки на событиях: кнопка «Остановки» вверху карты, галочки по 37 видам событий в 7 группах (войны, договоры, бои и захваты, колонизация, флоты, рой, прочее), фильтр «только моя фракция». Когда отмеченное событие случается, время встаёт на паузу ровно на нём, карта показывает систему и новость. Строки stop: и speed: пишутся в Player.log."
+      ],
+      "en": [
+        "The swarm is visible from orbit: a settlement under attack looks the same from 15 km and higher while the planet is large. Before, beyond 15 km only a few pixels were left.",
+        "New speed Max on the map: up to a year a second, or as fast as the computer can. The date bar shows the real speed.",
+        "Stops on events: the Stop on button at the top of the map, checkboxes for 37 event kinds in 7 groups (war, treaties, battles and conquest, colonisation, fleets, swarm, other), a filter for your faction only. When a checked event happens, time pauses exactly on it, and the map shows the system and the news item. stop: and speed: lines go to Player.log."
+      ]
+    },
+    {
+      "version": "v0.2.28",
+      "date": "2026-12-01T10:15:01Z",
+      "ru": [
+        "Пропуск времени ещё быстрее: +10 лет примерно за 35 секунд (было 44). ИИ дешевле решает, с кем воевать, а остановки симуляции стоят меньше. Мир от этого не меняется. В строках skip: в Player.log теперь видно, на что уходит время на каждом шаге, даже если игру закрыли посреди пропуска."
+      ],
+      "en": [
+        "The time skip is faster again: +10 years in about 35 seconds (was 44). The AI decides on wars more cheaply and every sim stop costs less. The world itself does not change. The skip: lines in Player.log now show where the time goes at every step, even if the game is closed mid-skip."
+      ]
+    },
+    {
+      "version": "v0.2.27",
+      "date": "2026-12-01T09:34:08Z",
+      "ru": [
+        "Пропуск времени на карте стал намного быстрее: +10 лет примерно за 40-50 секунд вместо часов. Тормозил стоящий на площадке корабль игрока: симуляция двигала его каждый тик. Во время пропуска видно скорость (игровых дней в секунду) и сколько осталось. Пока корабль в полёте или на орбите, пропуск недоступен: сначала посадите корабль. Каждый пропуск пишет строки skip: в Player.log, их можно прислать, если что-то тормозит."
+      ],
+      "en": [
+        "The time skip on the map is much faster: +10 years in about 40-50 seconds instead of hours. The player's parked ship was the cause: the sim moved it every tick. While a skip runs, the bar shows the speed (game days a second) and the time left. While the ship flies or is in orbit, the skip is off: land the ship first. Every skip writes skip: lines to Player.log; send them if something is slow."
+      ]
+    },
+    {
+      "version": "v0.2.26",
+      "date": "2026-11-30T23:36:53Z",
+      "ru": [
+        "Новости без долгих затиший: самая длинная пауза без заголовка теперь 1-4 месяца (было 5). Фракции заключают договоры в долгом мире, если не собираются нападать друг на друга. Колонизация идёт и в поздние годы: ожидание следующего корабля колонистов не больше 5 лет."
+      ],
+      "en": [
+        "No long news lulls: the longest run without a headline is now 1-4 months (was 5). Factions sign pacts during long peaces unless they plan to attack each other. Colonisation goes on in later years: the wait for the next colony ship is at most 5 years."
+      ]
+    },
+    {
+      "version": "v0.2.25",
+      "date": "2026-11-30T21:29:05Z",
+      "ru": [
+        "Фракции сначала расселяются, потом воюют: первые корабли колонистов уходят в первые игровые дни, к концу первого года стоит около 115 колоний. Войн в начале мало, и почти всегда с прямым соседом; захватов дальше 4 переходов от своих систем нет (кроме видов с вечной войной). Захват длится 1-3 дня, так что войны снова отнимают колонии."
+      ],
+      "en": [
+        "Factions expand before they fight: the first colony ships leave in the first game days, and about 115 colonies stand after the first year. Wars are rarer at the start and almost always against a direct neighbour; no conquest farther than 4 lanes from a faction's systems (except species with endless war). An invasion takes 1-3 days, so wars change hands of colonies again."
+      ]
+    },
+    {
+      "version": "v0.2.24",
+      "date": "2026-11-30T18:48:46Z",
+      "ru": [
+        "Карта галактики: пропуск времени на +1 день, +1 месяц, +1 год или +10 лет, с полосой прогресса и отменой; часы показывают дату. Флоты и корабли колонистов видны на линиях, по которым летят; клик показывает владельца, корабли, цель и время прибытия. Карта больше не прыгает, когда приходят новости; клик по строке новостей открывает последние 12. Новый старт «Последнее кресло»: песочница со вступлением из техдемо (Esc пропускает его)."
+      ],
+      "en": [
+        "Galaxy map: skip time by +1 day, +1 month, +1 year or +10 years, with a progress bar and Cancel; the clock shows the date. Fleets and colony ships are drawn on the lanes where they fly; click one to see owner, ships, destination and arrival. The map no longer jumps when news arrives; a click on the news line opens the last 12 headlines. New start \"The last seat\": the sandbox with the Last Seat opening (Esc skips it)."
+      ]
+    },
+    {
+      "version": "v0.2.23",
+      "date": "2026-11-30T17:11:15Z",
+      "ru": [
+        "У каждой колонии галактики теперь есть поселения с базами и роем, а не только у систем рядом с домом; старые сохранения получат их при «Продолжить». Карта системы обводит заселённые планеты цветом владельца, панель планеты показывает каждое поселение и его оборону. Фракции заселяют свободные планеты кораблями колонистов. Новости галактики идут ровнее: захват длится дни, перемирие месяц; строка новостей по клику показывает последние 12."
+      ],
+      "en": [
+        "Every colony in the galaxy now has its settlements with bases and a swarm, not only the systems near home; older saves get them on Continue. The system map rings colonised planets in the owner's colour; the planet panel lists each settlement with its defence state. Factions now colonise free planets with colony ships. Galactic news comes at an even pace: invasions take days, truces last a month; the news line opens on a click to show the last 12 headlines."
+      ]
+    },
+    {
+      "version": "v0.2.22",
+      "date": "2026-11-30T15:25:56Z",
+      "ru": [
+        "Оборона каждого поселения от роя теперь считается внутри симуляции галактики. Клавиши 1-6 задают размер роя сразу для всех поселений галактики (по умолчанию 2000; от 5000 поселения падают без помощи). Поселение под атакой платит меньше налогов; павший штаб даёт волнения и ослабляет гарнизон системы. Фракции посылают войска в самые пострадавшие поселения. Новые новости на карте: рой захватил штаб, фракция послала войска против роя. Меньше разрастаются империи: колонии фракции, которая держится из последних сил, могут восстать."
+      ],
+      "en": [
+        "The swarm defence of every settlement now runs inside the galaxy simulation. Keys 1-6 set the swarm size for every settlement in the galaxy at once (2000 by default; at 5000 and more settlements fall without help). A settlement under attack pays less tax; a fallen headquarters brings unrest and weakens the system's garrison. Factions send troops to their worst-hit settlements. New map news: a headquarters overrun by the swarm, troops sent against the swarm. Fewer runaway empires: colonies of a faction at its last stand can revolt."
+      ]
+    },
+    {
+      "version": "v0.2.21",
+      "date": "2026-11-30T13:46:48Z",
+      "ru": [
+        "Политика галактики, первая играбельная часть: у фракций есть виды и черты, мнения друг о друге, союзы, ненападение и вассалитет, войны и мир. Они строят флоты, сражаются, вторгаются и захватывают колонии; фракции гибнут и возрождаются в восстаниях. Карта галактики: кольца колоний в цвете хозяина, красные кольца там, где идёт бой, лента новостей, войны в легенде, вид, войны и договоры хозяина в боковой панели; новости о твоей фракции видны и в игре."
+      ],
+      "en": [
+        "Galaxy politics, first playable part: factions have species and traits, opinions of each other, alliances, non-aggression and vassal treaties, wars and peace. They build fleets, fight battles, invade and capture colonies; factions die and rise again in revolt. Galaxy map: colony rings in the owner's colour, red rings where battles run, a news line, wars in the legend, the owner's species, wars and treaties in the side panel; news about your faction also shows in the game."
+      ]
+    },
+    {
+      "version": "v0.2.20",
+      "date": "2026-11-30T12:17:18Z",
+      "ru": [
+        "Основа для политики галактики: мир теперь идёт от события к событию, долгие операции в других системах ничего не стоят, пока в них что-то не случится; спокойный игровой год считается примерно на 25% быстрее. В игре пока ничего нового не видно."
+      ],
+      "en": [
+        "Groundwork for galaxy politics: the world now moves from event to event, so long operations in other systems cost nothing until something happens; a quiet game year computes about 25% faster. Nothing new to see in the game yet."
+      ]
+    },
+    {
+      "version": "v0.2.19",
+      "date": "2026-11-28T06:29:52Z",
+      "ru": [
+        "Рой видно издалека и в темноте: жуки и дальний рой не становятся меньше нескольких пикселей и сохраняют тусклый ржавый тон на тёмной земле. Последнее кресло: в зале запускают ту же капсулу, в которой ты садишься; монитор висит на люке, E сначала отодвигает его, потом открывает люк."
+      ],
+      "en": [
+        "The swarm is visible from far away and in the dark: bugs and the far swarm never shrink below a few pixels and keep a dim rust tone on dark ground. The last seat: the hall launches the same pod you land in; the monitor hangs on the hatch, and E first slides it aside, then opens the hatch."
+      ]
+    },
+    {
+      "version": "v0.2.18",
+      "date": "2026-11-27T20:16:57Z",
+      "ru": [
+        "Последнее кресло: монитор капсулы теперь ясно показывает посадку: освещённая планета с горизонтом и звёздами, растущее впереди поселение, пыль и отсвет двигателей при касании. Сквозь капсулу после выхода больше не пройти."
+      ],
+      "en": [
+        "The last seat: the pod monitor now clearly shows the landing: the lit planet with its horizon and stars, the home settlement growing ahead, dust and engine glare at touchdown. You no longer walk through the pod after stepping out."
+      ]
+    },
+    {
+      "version": "v0.2.17",
+      "date": "2026-11-27T19:31:38Z",
+      "ru": [
+        "Новое техдемо «Последнее кресло»: последовательность запуска. Зайдите в зал запуска, сядьте в последнее кресло, посмотрите, как другие роботы отправляют разум через портал, скопируйтесь в дрон-зонд, проснитесь в капсуле, приземлитесь на планету и выйдите по E. Пробел (удерживать) пропускает ожидание, Esc возвращает в список.",
+        "Первые звуки в игре: все синтезированы."
+      ],
+      "en": [
+        "New tech demo \"The last seat\": the launch sequence. Walk into the launch hall, take the last seat, watch the other robots send their minds through the portal, get copied into a probe drone, boot up in a pod, land on the planet and step out with E. Hold Space to skip waits, Esc returns to the list.",
+        "First sounds in the game: all synthesised."
+      ]
+    },
+    {
+      "version": "v0.2.16",
+      "date": "2026-11-27T17:51:22Z",
+      "ru": [
+        "Бои идут везде в игровом времени: каждое поселение галактики воюет с начала игры, дальние считаются крупным шагом, ускорение времени на карте двигает и бой рядом с вами.",
+        "Клавиши 1-6 задают размер роя сразу для всех поселений галактики.",
+        "Дальний вид роя держится, пока планета занимает около половины экрана, дальше становится простым пятном. Теперь он лежит в той же полосе, что и настоящий рой.",
+        "Выстрелы турелей дальнего поселения видны, только пока виден его рой."
+      ],
+      "en": [
+        "Battles go on everywhere in game time: every settlement in the galaxy fights from the game start, the far ones are computed coarsely, and time acceleration on the map moves the battle near you too.",
+        "Keys 1-6 set the swarm size for every settlement in the galaxy at once.",
+        "The far swarm view lasts while the planet fills about half the screen, then turns into a plain spot. It now covers the same band as the real swarm.",
+        "Turret shots of a far settlement are drawn only while its swarm is visible."
+      ]
+    },
+    {
+      "version": "v0.2.15",
+      "date": "2026-11-27T17:02:28Z",
+      "ru": [
+        "Перелёты с карты галактики. На карте три уровня: галактика, звёздная система, планета. Выберите систему, планету или поселение и нажмите «Лететь: ...». Tab в кресле пилота открывает карту на текущей системе. Старый список убран.",
+        "Пешком кнопка неактивна и подсказывает, как сесть в корабль."
+      ],
+      "en": [
+        "Travel from the galaxy map. The map has three levels: galaxy, star system, planet. Pick a system, a planet or a settlement and press \"Fly to ...\". Tab in the pilot seat opens the map at the current system. The old list panel is gone.",
+        "On foot the button is greyed out and says how to board the ship."
+      ]
+    },
+    {
+      "version": "v0.2.14",
+      "date": "2026-11-27T14:32:03Z",
+      "ru": [
+        "Клавиши 1-6 меняют размер роя сразу: новые юниты сразу идут с кольца спавна, а не со следующей волной; при уменьшении первыми исчезают самые дальние."
+      ],
+      "en": [
+        "Keys 1-6 change the swarm size right away: new units come in from the spawn ring at once instead of with the next wave, and fewer units means the farthest go first."
+      ]
+    },
+    {
+      "version": "v0.2.13",
+      "date": "2026-11-27T11:51:24Z",
+      "ru": [
+        "Игра идёт плавнее: ландшафт планет, далёкие планеты и дальняя масса роя теперь загружаются по кусочку за кадр, первый выстрел из минигана больше не даёт рывка. Земля у домашнего поселения снова прорисовывается примерно за 2 секунды после Новой игры."
+      ],
+      "en": [
+        "Smoother play: planet terrain, distant planets and the swarm's far mass now load one piece per frame, and the first minigun shot no longer hitches. The ground at your home settlement sharpens in about 2 seconds after New game again."
+      ]
+    },
+    {
+      "version": "v0.2.12",
+      "date": "2026-11-27T09:36:11Z",
+      "ru": [
+        "Больше нет рывков при прилёте. Поселения, их оборона и рой теперь подгружаются понемногу по мере приближения. Это работает одинаково при перелёте на двигателе, ручном полёте, ходьбе и после Продолжить. На тестовой машине ни один кадр не длился дольше 50 мс (раньше до 100 мс), а песочница работает примерно на 25% быстрее."
+      ],
+      "en": [
+        "No more stutter on arrival. Settlements, their defences and the swarm now load a little at a time as you get close, the same whether you use the drive, fly by hand, walk or press Continue. On the test machine no frame took longer than 50 ms (before: up to 100 ms), and the sandbox runs about 25% faster."
+      ]
+    },
+    {
+      "version": "v0.2.11",
+      "date": "2026-11-27T01:12:47Z",
+      "ru": [
+        "Новая игра и Продолжить теперь открывают играбельный мир, экрана-заглушки больше нет. Вы стоите пешком в своём поселении, рядом на площадке ваш корабль, поселение отбивается от роя. На каждой планете в пределах двух прыжков от старта 3-5 поселений, всего около 145. Расстояние между соседними поселениями 2-5 км.",
+        "Пешком: миниган (левая кнопка мыши) и бинокль (B). Маркер показывает путь к кораблю. E у двери: подняться на борт.",
+        "В кресле пилота можно лететь руками или нажать Tab и выбрать любое поселение, планету или систему. Перелёт занимает 2-5 секунд. Корабль поворачивает нос к цели, звёзды вытягиваются в полосы, маркер показывает цель, расстояние и оставшееся время. При посадке открывается окошко посадочной камеры.",
+        "Esc: меню (Продолжить, Сохранить, Главное меню). M: карта. F3: отладочные строки. Старые сохранения загружаются."
+      ],
+      "en": [
+        "New game and Continue now open the playable world; the placeholder screen is gone. You stand on foot at your settlement, your ship on its pad nearby, the settlement fighting off the swarm. Every planet within two jumps of the start has 3-5 settlements, about 145 in all, 2-5 km apart.",
+        "On foot: the minigun (left mouse) and binoculars (B). A marker leads to your ship; E at its door to board.",
+        "In the pilot seat, fly by hand or press Tab and pick any settlement, planet or system: every trip takes 2-5 seconds. The nose turns to the target, stars stretch into streaks, a marker shows the target, distance and time left; a landing camera inset opens on the way down.",
+        "Esc: menu (Continue, Save, Main menu). M: map. F3: debug lines. Old saves load."
+      ]
+    },
+    {
+      "version": "v0.2.10",
+      "date": "2026-11-26T22:06:47Z",
+      "ru": [
+        "Полёт (Тех. демо, Полёт): корабль летает по настоящей звёздной системе со всеми её планетами и лунами. В кресле пилота: мышь задаёт тангаж и рыскание, Q/E крен, WASD тягу и сдвиг, Space/Ctrl вверх и вниз, X включает и выключает помощь в полёте. Чем выше над поверхностью, тем выше потолок скорости, Shift удваивает его. Tab открывает панель навигации: площадки, орбиты, поселения и другие системы. Любой перелёт занимает от 2 до 5 секунд, даже к звезде за 966 световых лет. Это непрерывный полёт, без телепорта.",
+        "Автопилот: клавиши 1/2/3 снова работают. Раньше они не срабатывали, если на карте галактики время поставили на паузу. Теперь закрытие карты снимает паузу, а цифры на дополнительной клавиатуре работают и при выключенном NumLock."
+      ],
+      "en": [
+        "Flight (Tech demos, Flight): the ship flies a real star system with all its planets and moons. In the pilot seat: mouse for pitch and yaw, Q/E roll, WASD thrust and strafe, Space/Ctrl up and down, X toggles flight assist. The higher above the surface, the higher the speed cap; Shift doubles it. Tab opens the navigation panel: pads, orbits, settlements and other systems. Every trip takes 2 to 5 seconds, even to a star 966 light years away. It is continuous flight, not a teleport.",
+        "Autopilot: keys 1/2/3 work again. They did nothing after time was paused on the galaxy map. Closing the map now unpauses, and the keypad digits work with NumLock off."
+      ]
+    },
+    {
+      "version": "v0.2.9",
+      "date": "2026-11-26T20:36:11Z",
+      "ru": [
+        "Колония (C в игре или Тех. демо, Колония): на планете несколько поселений, и каждое всё время отбивается от роя. Рядом с вами рой настоящий, вдали он виден как живая масса вокруг поселения. Бинокль на B показывает настоящий рой там, куда вы смотрите. Левая кнопка мыши: миниган, убивает с одного попадания. Клавиши 1-6 задают размер роя, от 1 до 50 тысяч. Рабочие теперь работают, носят груз на склад и возвращаются, весь цикл укладывается в минуту.",
+        "Вселение: вид от первого лица больше не закрыт наполовину. Миниган есть у тела, у меха и у дрона.",
+        "Тех. демо: кнопка «Назад» больше не наезжает на последний пункт."
+      ],
+      "en": [
+        "Colony (C in the game, or Tech demos, Colony): a planet has several settlements, and each one fights off the swarm all the time. Near you the swarm is real; far away it shows as a living mass around the settlement. Binoculars on B show the real swarm where you look. Left mouse: a minigun that kills with one hit. Keys 1-6 set the swarm size, from 1 to 50 thousand. Workers now work, carry goods to the store and walk back, the whole cycle within a minute.",
+        "Possession: the first-person view is no longer half covered. The body, the mech and the drone all have the minigun.",
+        "Tech demos: the Back button no longer overlaps the last entry."
+      ]
+    },
+    {
+      "version": "v0.2.8",
+      "date": "2026-11-26T15:57:01Z",
+      "ru": [
+        "Ходьба по планете: больше нет зависаний на одну-пять секунд, даже когда процессор занят другими программами. Рельеф строится быстрее (около 115 fps вместо 103 на тестовом ноутбуке)."
+      ],
+      "en": [
+        "Planet walk: no more freezes of one to five seconds while walking on a planet, even when other programs load the processor. The terrain also builds faster (about 115 fps instead of 103 on the test laptop)."
+      ]
+    },
+    {
+      "version": "v0.2.7",
+      "date": "2026-11-26T15:16:53Z",
+      "ru": [
+        "Tech demos → «Вселение»: агент игрока может оставить тело и управлять другим юнитом. E у терминала берёт дрона (вид сверху, правый клик отправляет его в точку), R у меха садится в кабину, Q возвращает в тело.",
+        "NPC-капитан водит корабль теми же приказами, что и игрок: садится на дальнюю площадку и возвращается домой.",
+        "Бои отрядов: F показывает бой целиком, G решает его сразу по тем же правилам, C сравнивает оба способа на 100 боях. Консольная команда possess."
+      ],
+      "en": [
+        "Tech demos → Possession: the player's agent can leave the body and drive another unit. E at a terminal takes a drone (top view, right click sends it somewhere), R by a mech climbs into the cockpit, Q returns to the body.",
+        "An NPC captain flies a ship by the same orders as a player: it lands on the far pad and comes back home.",
+        "Squad fights: F plays one in full, G decides it at once by the same rules, C compares both over 100 runs. Console command possess."
+      ]
+    },
+    {
+      "version": "v0.2.6",
+      "date": "2026-11-26T14:39:08Z",
+      "ru": [
+        "Колонии: база колонии стоит на её планете, в ней здания и рабочие, которые носят товары на склад. Клавиша C на экране игры или Tech demos → «Колония».",
+        "Если отойти дальше 1,5 км или ускорить время на карте галактики, база переходит на быстрый расчёт с тем же выпуском; когда вернёшься, рабочие снова на месте.",
+        "Демо планеты из запущенной игры теперь открывает твою стартовую планету. Консольная команда colony (open, close, info)."
+      ],
+      "en": [
+        "Colonies: a colony's base stands on its planet with buildings and workers who carry goods to the store. Press C on the game screen, or open Tech demos → Colony.",
+        "Walk more than 1.5 km away or speed time up on the galaxy map, and the base switches to a fast calculation with the same output; come back and the workers are there again.",
+        "The planet demo from a running game now opens your own start planet. Console command colony (open, close, info)."
+      ]
+    },
+    {
+      "version": "v0.2.5",
+      "date": "2026-11-26T12:00:03Z",
+      "ru": [
+        "Tech demos → «Корабль»: можно ходить внутри летящего корабля (у салона своя физика, на скорости 1 км/с ничего не дрожит). G бросает ящик, E садится в кресло пилота и открывает дверь после посадки.",
+        "Автопилот взлетает на орбиту, перелетает к луне и садится на неё без экранов загрузки. На луне можно выйти и вернуться на борт.",
+        "Консольная команда ship (close, info, goto orbit|moon|home|off)."
+      ],
+      "en": [
+        "Tech demos → Ship: walk inside a flying ship (the cabin has its own physics; nothing shakes at 1 km/s). G drops a crate, E takes the pilot seat and opens the door after landing.",
+        "The autopilot takes off to orbit, flies to the moon and lands there with no loading screens. On the moon you can step outside and board again.",
+        "Console command ship (close, info, goto orbit|moon|home|off)."
+      ]
+    },
+    {
+      "version": "v0.2.4",
+      "date": "2026-11-26T10:39:10Z",
+      "ru": [
+        "Новая игра: выбор происхождения (житель центральных миров, старатель на фронтире, поселенец у границы). Происхождение задаёт персонажа, место старта и соседей; одинаковые происхождение и сид дают одну и ту же галактику.",
+        "В главном меню появились «Продолжить» и «Новая игра». На карте галактики (M) отмечена система, где находится игрок.",
+        "Моды: ModAPI 1.1 даёт модам чтение симуляции (галактика, колонии, игрок, события). Происхождение можно добавить модом без кода, пример example_origin.",
+        "Сохранения: формат 4, старые сохранения загружаются."
+      ],
+      "en": [
+        "New game: choose an origin (core world citizen, frontier prospector, border settler). The origin sets the character, the start location and the neighbours; the same origin and seed give the same galaxy.",
+        "The main menu has Continue and New game. The galaxy map (M) marks the system where the player is.",
+        "Mods: ModAPI 1.1 lets mods read the simulation (galaxy, colonies, the player, events). A mod can add an origin without code, see example_origin.",
+        "Saves: format 4; older saves load."
+      ]
+    },
+    {
+      "version": "v0.2.3",
+      "date": "2026-11-26T09:17:20Z",
+      "ru": [
+        "Tech demos → «Планета»: процедурная планета радиусом около 25 км. Можно ходить от первого лица (WASD, Shift бег, F полёт), рельеф подгружается с деталями до горизонта.",
+        "Клавиша B ставит постройку: земля под ней выравнивается и сохраняется вместе с миром.",
+        "Консольная команда planet (open, close, info, build, go МЕТРЫ)."
+      ],
+      "en": [
+        "Tech demos → Planet: a procedural planet of about 25 km radius. Walk in first person (WASD, Shift to run, F to fly); terrain streams in with detail out to the horizon.",
+        "B places a building: the ground under it is flattened and saved with the world.",
+        "Console command planet (open, close, info, build, go METRES)."
+      ]
+    },
+    {
+      "version": "v0.2.2",
+      "date": "2026-11-26T07:56:37Z",
+      "ru": [
+        "Галактика: 200 звёздных систем, 5 фракций, 60 колоний с почасовой экономикой. Клавиша M на игровом экране открывает карту галактики.",
+        "На карте время можно ставить на паузу и ускорять от x1 до x1000.",
+        "Мир сохраняется в saves/world.osav рядом с game.json.",
+        "Консольная команда galaxy показывает состояние галактики.",
+        "Меню «Техдемо»: рой на видеокарте. От 1 000 до 10 000 юнитов идут на базу по полю потоков, огибают здания и гибнут под огнём турелей.",
+        "Клавиши 1-4 переключают число юнитов (1k, 2k, 5k, 10k); мышь вращает камеру, колесо приближает.",
+        "Самопроверка (-selftest) замеряет рой при 1k-10k юнитов и честно пишет, когда кадры упираются в выключенный дисплей."
+      ],
+      "en": [
+        "Galaxy: 200 star systems, 5 factions, 60 colonies with an hourly economy. M on the game screen opens the galaxy map.",
+        "On the map, time can be paused and sped up from x1 to x1000.",
+        "The world is saved to saves/world.osav next to game.json.",
+        "Console command galaxy shows the state of the galaxy.",
+        "Tech demos menu: GPU swarm. 1,000 to 10,000 units march on a base over a flow field, route around buildings and die to turret fire.",
+        "Keys 1-4 switch the unit count (1k, 2k, 5k, 10k); drag the mouse to orbit, wheel to zoom.",
+        "The self-test (-selftest) measures the swarm at 1k-10k units and says when frames are held back by a display that is off."
+      ]
+    },
+    {
+      "version": "v0.2.0",
+      "date": "2026-11-25T20:49:09Z",
+      "ru": [
+        "Графика переведена на URP: на игровом экране освещённая 3D-сцена с тенями.",
+        "Главное меню и экран модов сделаны на UI Toolkit, новый шрифт с кириллицей.",
+        "Внутри игры работает симуляция мира (Omega.Sim): счётчик тиков на экране, консольная команда sim (pause, resume, speed X).",
+        "Самопроверка (-selftest) пишет fps, время кадра и память."
+      ],
+      "en": [
+        "Graphics moved to URP: the game screen shows a lit 3D scene with shadows.",
+        "Main menu and Mods screen rebuilt in UI Toolkit, new font with Cyrillic.",
+        "The world simulation (Omega.Sim) runs in the game: tick counter on screen, console command sim (pause, resume, speed X).",
+        "The self-test (-selftest) reports fps, frame times and memory."
+      ]
+    },
+    {
+      "version": "v0.1.1",
+      "date": "2026-11-25T14:48:20Z",
+      "ru": [
+        "Первая сборка: главное меню, менеджер модов, консоль."
+      ],
+      "en": [
+        "First build: main menu, mod manager, console."
+      ]
+    }
+  ]
+}
