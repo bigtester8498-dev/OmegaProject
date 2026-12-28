@@ -64,6 +64,7 @@ namespace OmegaLauncher
             ["notes.new1"] = new[] { "Ещё не установлено (одно обновление)", "Not installed yet (1 update)" },
             ["notes.installed"] = new[] { "Установлена: {0}", "Installed: {0}" },
             ["notes.more"] = new[] { "+ ещё обновлений с вашей версии: {0}, см. «Что нового»", "+ {0} more updates since your version, see What's new" },
+            ["notes.older"] = new[] { "Показать ранние версии: {0}", "Show earlier versions: {0}" },
             ["notes.more1"] = new[] { "+ ещё одно обновление с вашей версии, см. «Что нового»", "+ 1 more update since your version, see What's new" },
             ["launcher.version"] = new[] { "версия лаунчера: {0}", "launcher version: {0}" },
             ["st.blocked.running"] = new[] { "Игра запущена: установка, обновление и проверка файлов недоступны, пока она не закрыта.", "The game is running: install, update and file checks wait until it is closed." },

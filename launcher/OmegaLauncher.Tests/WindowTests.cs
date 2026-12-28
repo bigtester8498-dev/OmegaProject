@@ -261,5 +261,63 @@ namespace OmegaLauncher.Tests
                 }
             }
         }
+
+        /// <summary>The history had grown to 367 versions by December 2026 and the window took seconds to open: the box was
+        /// filled a piece at a time. It takes the whole history in one pass.</summary>
+        [Fact]
+        public void PatchNotes_LongHistoryOpensFast()
+        {
+            var notes = new List<PatchNote>();
+            for (var i = 367; i >= 1; i--)
+            {
+                var ru = new List<string>();
+                for (var k = 0; k < 5; k++)
+                {
+                    ru.Add("Строка " + k + " {x} \\ " + new string('ж', 120));
+                }
+
+                notes.Add(new PatchNote("0.2." + i, "2026-12-28", ru, ru));
+            }
+
+            Sta(() =>
+            {
+                var watch = System.Diagnostics.Stopwatch.StartNew();
+                using (var form = new PatchNotesForm(notes, "0.2.300"))
+                {
+                    form.CreateControl();
+                    var box = Field<RichTextBox>(form, "_text");
+                    var text = box.Text;
+                    watch.Stop();
+                    Console.WriteLine("notes window: " + watch.ElapsedMilliseconds + " ms, " + text.Length + " characters");
+                    var pieces = PatchNotesForm.Render(NotesSplit.Split(notes, "0.2.300"));
+                    var first = PatchNotesForm.FirstPieces(pieces, PatchNotesForm.FirstShown, out var earlier);
+                    Assert.Equal(367 - PatchNotesForm.FirstShown, earlier);
+                    Assert.Equal(string.Join("\n", first.Select(p => p.Value)), text);
+                    Assert.EndsWith(new string('ж', 120), text);
+                    var older = Field<Button>(form, "_olderButton");
+                    Assert.Contains(earlier.ToString(), older.Text);
+                    // the heading of the versions not installed yet: bold, in the new colour
+                    box.Select(0, 1);
+                    Assert.True(box.SelectionFont.Bold);
+                    Assert.Equal(Theme.Amber.ToArgb(), box.SelectionColor.ToArgb());
+
+                    // the button brings the whole history and goes away
+                    // (a button of a window that is not shown takes no click)
+                    form.GetType().GetMethod("ShowAll", BindingFlags.Instance | BindingFlags.NonPublic)!.Invoke(form, null);
+                    text = box.Text;
+                    Assert.False(older.Visible);
+                    Assert.Equal(string.Join("\n", pieces.Select(p => p.Value)), text);
+                    // the first line is the heading of the versions not installed yet: bold, in the new colour
+                    box.Select(0, 1);
+                    Assert.True(box.SelectionFont.Bold);
+                    Assert.Equal(Theme.Amber.ToArgb(), box.SelectionColor.ToArgb());
+                    // a plain line of the installed version
+                    box.Select(text.Length - 2, 1);
+                    Assert.False(box.SelectionFont.Bold);
+                    Assert.Equal(MainForm.BodyColor.ToArgb(), box.SelectionColor.ToArgb());
+                    Assert.True(watch.ElapsedMilliseconds < 1500, "the notes window took " + watch.ElapsedMilliseconds + " ms");
+                }
+            });
+        }
     }
 }

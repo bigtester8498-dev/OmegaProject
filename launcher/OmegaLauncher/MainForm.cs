@@ -1491,6 +1491,12 @@ namespace OmegaLauncher
         private readonly RichTextBox _text;
         private readonly FrameBox _textBox;
         private readonly Button _closeButton;
+        private readonly Button _olderButton;
+        private readonly IList<KeyValuePair<PieceKind, string>> _pieces;
+
+        /// <summary>Versions shown when the window opens; the earlier ones come with the button. The window opens in the
+        /// same time however long the history grows (367 versions in December 2026, about ten more a day).</summary>
+        public const int FirstShown = 30;
 
         /// <summary>Text colour of the versions the player has not installed yet and of their heading.</summary>
         private static readonly Color NewColor = Theme.Amber;
@@ -1524,13 +1530,19 @@ namespace OmegaLauncher
                 TabStop = false
             };
             Theme.DarkScrollBars(_text);
-            Fill(_text, Render(NotesSplit.Split(notes, installedVersion)));
+            _pieces = Render(NotesSplit.Split(notes, installedVersion));
+            Fill(_text, FirstPieces(_pieces, FirstShown, out var earlier));
             _textBox = new FrameBox(_text, 8);
+
+            _olderButton = MainForm.MakeButton(Texts.T("notes.older", earlier), PipButtonKind.Normal, 9.75f, FontStyle.Regular);
+            _olderButton.Visible = earlier > 0;
+            _olderButton.Click += (s, e) => ShowAll();
 
             _closeButton = MainForm.MakeButton(Texts.T("btn.close"), PipButtonKind.Normal, 9.75f, FontStyle.Regular);
             _closeButton.DialogResult = DialogResult.OK;
 
             Controls.Add(_textBox);
+            Controls.Add(_olderButton);
             Controls.Add(_closeButton);
             AcceptButton = _closeButton;
             CancelButton = _closeButton;
@@ -1616,45 +1628,134 @@ namespace OmegaLauncher
             return pieces;
         }
 
+        /// <summary>The pieces up to and with the first <paramref name="versions"/> versions; <paramref name="earlier"/>
+        /// is how many versions are left out (0: the list is whole).</summary>
+        public static IList<KeyValuePair<PieceKind, string>> FirstPieces(IList<KeyValuePair<PieceKind, string>> pieces, int versions, out int earlier)
+        {
+            var seen = 0;
+            var cut = pieces.Count;
+            for (var i = 0; i < pieces.Count; i++)
+            {
+                if (pieces[i].Key != PieceKind.NewVersion && pieces[i].Key != PieceKind.Version)
+                {
+                    continue;
+                }
+
+                seen++;
+                if (seen == versions + 1)
+                {
+                    cut = i;
+                }
+            }
+
+            earlier = Math.Max(0, seen - versions);
+            if (earlier == 0)
+            {
+                return pieces;
+            }
+
+            // no empty line or divider is left hanging at the end
+            while (cut > 0 && (pieces[cut - 1].Key == PieceKind.Empty || pieces[cut - 1].Key == PieceKind.Divider))
+            {
+                cut--;
+            }
+
+            var first = new List<KeyValuePair<PieceKind, string>>(cut);
+            for (var i = 0; i < cut; i++)
+            {
+                first.Add(pieces[i]);
+            }
+
+            return first;
+        }
+
+        /// <summary>The whole history, with the view left where the short list ended.</summary>
+        private void ShowAll()
+        {
+            var at = _text.TextLength;
+            Cursor = Cursors.WaitCursor;
+            try
+            {
+                Fill(_text, _pieces);
+            }
+            finally
+            {
+                Cursor = Cursors.Default;
+            }
+
+            _olderButton.Visible = false;
+            _text.SelectionStart = Math.Min(at, _text.TextLength);
+            _text.SelectionLength = 0;
+            _text.ScrollToCaret();
+            _closeButton.Focus();
+        }
+
+        /// <summary>The box takes the whole history as one RTF document. Up to December 2026 it was appended a piece at a
+        /// time, each with its own selection; with 367 versions (2,900 pieces) the window took 10 s to open.</summary>
         private static void Fill(RichTextBox box, IList<KeyValuePair<PieceKind, string>> pieces)
         {
-            var regular = box.Font;
-            // The box keeps the formatting as RTF, so the bold font is not needed after the fill.
-            using var bold = new Font(regular, FontStyle.Bold);
+            box.Rtf = ToRtf(pieces, box.Font);
+            box.SelectionStart = 0;
+            box.SelectionLength = 0;
+        }
+
+        /// <summary>The styled lines as RTF: one font, three colours, bold for headings and versions.</summary>
+        public static string ToRtf(IList<KeyValuePair<PieceKind, string>> pieces, Font font)
+        {
+            var length = 256;
+            for (var i = 0; i < pieces.Count; i++)
+            {
+                length += (pieces[i].Value.Length * 7) + 16;
+            }
+
+            var rtf = new StringBuilder(length);
+            rtf.Append(@"{\rtf1\ansi\deff0{\fonttbl{\f0\fnil\fcharset1 ");
+            AppendRtfText(rtf, font.Name);
+            rtf.Append(@";}}{\colortbl ;");
+            foreach (var color in new[] { MainForm.BodyColor, NewColor, MainForm.StatusColor })
+            {
+                rtf.Append(@"\red").Append(color.R).Append(@"\green").Append(color.G).Append(@"\blue").Append(color.B).Append(';');
+            }
+
+            rtf.Append(@"}\pard\f0\fs").Append((int)Math.Round(font.SizeInPoints * 2)).Append(' ');
             for (var i = 0; i < pieces.Count; i++)
             {
                 var kind = pieces[i].Key;
-                box.SelectionStart = box.TextLength;
-                box.SelectionLength = 0;
-                switch (kind)
+                var isNew = kind == PieceKind.NewHeading || kind == PieceKind.NewVersion;
+                var bold = isNew || kind == PieceKind.Version;
+                rtf.Append(isNew ? @"\cf2" : kind == PieceKind.Divider ? @"\cf3" : @"\cf1").Append(bold ? @"\b " : @"\b0 ");
+                AppendRtfText(rtf, pieces[i].Value);
+                if (i + 1 < pieces.Count)
                 {
-                    case PieceKind.NewHeading:
-                        box.SelectionFont = bold;
-                        box.SelectionColor = NewColor;
-                        break;
-                    case PieceKind.NewVersion:
-                        box.SelectionFont = bold;
-                        box.SelectionColor = NewColor;
-                        break;
-                    case PieceKind.Divider:
-                        box.SelectionFont = regular;
-                        box.SelectionColor = MainForm.StatusColor;
-                        break;
-                    case PieceKind.Version:
-                        box.SelectionFont = bold;
-                        box.SelectionColor = MainForm.BodyColor;
-                        break;
-                    default:
-                        box.SelectionFont = regular;
-                        box.SelectionColor = MainForm.BodyColor;
-                        break;
+                    rtf.Append("\\par\n");
                 }
-
-                box.AppendText(i + 1 < pieces.Count ? pieces[i].Value + "\n" : pieces[i].Value);
             }
 
-            box.SelectionStart = 0;
-            box.SelectionLength = 0;
+            return rtf.Append('}').ToString();
+        }
+
+        private static void AppendRtfText(StringBuilder rtf, string text)
+        {
+            foreach (var c in text)
+            {
+                if (c == '\\' || c == '{' || c == '}')
+                {
+                    rtf.Append('\\').Append(c);
+                }
+                else if (c == '\n')
+                {
+                    rtf.Append(@"\line ");
+                }
+                else if (c >= ' ' && c < 128)
+                {
+                    rtf.Append(c);
+                }
+                else if (c >= 128)
+                {
+                    // RTF takes a UTF-16 unit as a signed 16-bit number; the "?" is what a reader without Unicode shows
+                    rtf.Append(@"\u").Append((short)c).Append('?');
+                }
+            }
         }
 
         private void LayoutUi()
@@ -1668,6 +1769,8 @@ namespace OmegaLauncher
             var buttonHeight = Theme.S(32);
             var buttonWidth = Math.Max(Theme.S(120), TextRenderer.MeasureText(_closeButton.Text, _closeButton.Font).Width + Theme.S(32));
             _closeButton.Bounds = new Rectangle(ClientSize.Width - Pad - buttonWidth, ClientSize.Height - Pad - buttonHeight, buttonWidth, buttonHeight);
+            var olderWidth = Math.Min(_closeButton.Left - Theme.S(12) - Pad, TextRenderer.MeasureText(_olderButton.Text, _olderButton.Font).Width + Theme.S(32));
+            _olderButton.Bounds = new Rectangle(Pad, _closeButton.Top, olderWidth, buttonHeight);
             _textBox.Bounds = new Rectangle(Pad, Pad, width, _closeButton.Top - Theme.S(12) - Pad);
             _textBox.LayoutChild();
         }
