@@ -123,9 +123,9 @@ Workflows in `.github/workflows/`: `launcher-build` (build, test, rolling releas
 
 ## The window "What's new"
 
-The button "Что нового" opens the published change history (, every version of both channels). The window
-shows the newest 30 versions (); the button "Показать ранние версии: N" under the text loads
+The button "Что нового" opens the published change history (`notes.json`, every version of both channels). The window
+shows the newest 30 versions (`PatchNotesForm.FirstShown`); the button "Показать ранние версии: N" under the text loads
 the rest and leaves the view where the short list ended. The text goes into the box as one RTF document
-(). Why: in December 2026 the history had 367 versions and grew by about ten a day; filled a piece
+(`PatchNotesForm.ToRtf`). Why: in December 2026 the history had 367 versions and grew by about ten a day; filled a piece
 at a time, the window took 10 s to open on the build machine. Now a real click opens it in 0.25-0.5 s there, whatever
 the length of the history; the whole history loads in about a second on the button.
